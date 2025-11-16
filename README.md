@@ -39,7 +39,7 @@ For detailed setup and migration instructions, see [Claude Desktop Integration](
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/run-skill.git
+git clone https://github.com/mz462/run-skill.git
 cd run-skill
 
 # Create virtual environment
