@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "motherduck": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-motherduck",
+        "--db-path",
+        "md:runs_db",
+        "--motherduck-token",
+        "YOUR_MOTHERDUCK_TOKEN_HERE"
+      ]
+    }
+  }
+}
